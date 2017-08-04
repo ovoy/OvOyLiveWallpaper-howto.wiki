@@ -4,20 +4,22 @@
 1. Live2d/Spine anime Editor   
 2. Download OvOy Live Wallpaper from Google play (version 0.853.* or above)  
 
-## Prepare your project folder
-Your project folder should contain below files.
+## Prepare your project folder 
+Project folder should contain below files. Please check [/ovoy_demo_project](https://github.com/ovoy/OvOyLiveWallpaper-howto/tree/master/ovoy_demo_project) . 
 
-1. Spine asset.  
+![image1](https://user-images.githubusercontent.com/2238547/28965261-c2af2230-7942-11e7-9a80-b3a2ae2b42d4.png)
+
+1.Spine asset.  
 Export your spine asset with json format including three files:  
 xxx.atlas  
 xxx.json   
 xxx.png    
 
-NOTE1: Please refer to [HOW-to export your spine asset]  
+NOTE1: Please refer to [how-to-export-your-spine-asset](https://github.com/ovoy/OvOyLiveWallpaper-howto/wiki/User-Guide/_edit#how-to-export-your-spine-asset)  
 NOTE2: Live2d (TBD)  
  
 
-2. [My_Model_name].model.json  
+2.[My_Model_name].model.json  
 Configure the properties in model.json  
 ```
 {
@@ -51,12 +53,9 @@ Configure the properties in model.json
 
 ```
 
-3. edit behavior.lua to custom your behavior of Actor
-4. provide the background image file which is defined in #2
-5. provide dialog image
-
-
-## HOW-to export your spine asset
+3.edit behavior.lua to custom your behavior of Actor
+4.provide the background image file which is defined in #2
+5.provide dialog image
 
 ## Pack your project file and test
 1. zip your project folder. ex:ovoy_demo_project.zip
@@ -65,5 +64,20 @@ ex:
 ```
 adb push ovoy_demo_project.zip /sdcard/Download
 ```
-3. Launch OvOy App and enter customs mode(自訂角色模式)
+3. Launch OvOy App and enter customs mode(自訂角色模式)  
+![image2](https://user-images.githubusercontent.com/2238547/28965426-92c99a18-7943-11e7-9660-c8af261f6ad4.png)
 
+4. Select ovoy_demo_project.zip
+
+5. Go back to desktop and test your model  
+![image3](https://user-images.githubusercontent.com/2238547/28965641-aec9531a-7944-11e7-8be1-cd97eee8eac7.png)
+
+
+## HOW-to export your spine asset
+
+
+## About OvOy
+[Facebook](https://www.facebook.com/ovoylivewallpaper)  
+[Web](http://ovoy.mobi)  
+[Google Play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp)   
+iOS (Coming Soon)  
