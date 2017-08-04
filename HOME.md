@@ -1,10 +1,10 @@
 # HOW to make a OvOy Live Wallpaper
 
-## Setup and Prerequisites
+# Setup and Prerequisites
 1. Live2d/Spine anime Editor   
 2. Download OvOy Live Wallpaper from [Google play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp) (version 0.853.* or above)  
 
-## Prepare your project folder 
+# Prepare your project folder 
 Project folder should contain below files. Please check [/ovoy_demo_project](https://github.com/ovoy/OvOyLiveWallpaper-howto/tree/master/ovoy_demo_project) . 
 
 ![image1](https://user-images.githubusercontent.com/2238547/28965261-c2af2230-7942-11e7-9a80-b3a2ae2b42d4.png)
@@ -59,7 +59,9 @@ Sample: [/behavior](https://github.com/ovoy/OvOyLiveWallpaper-howto/tree/master/
 ### 4. provide the background image file which is defined in #2
 ### 5. provide dialog image
 
-## Pack your project file and test
+
+  
+# Pack your project file and test
 1. zip your project folder. ex:ovoy_demo_project.zip
 2. push ovoy_demo_project.zip to your phone external storage.
 ex:
@@ -67,15 +69,16 @@ ex:
 adb push ovoy_demo_project.zip /sdcard/Download
 ```
 3. Launch OvOy App and enter customs mode(自訂角色模式)  
-![image2](https://user-images.githubusercontent.com/2238547/28965426-92c99a18-7943-11e7-9660-c8af261f6ad4.png)
+![image2](https://user-images.githubusercontent.com/2238547/28967559-42ae6c60-794e-11e7-8245-b097c18ad6b4.png)
+
 
 4. Select ovoy_demo_project.zip
 
 5. Go back to desktop and test your model  
-![image3](https://user-images.githubusercontent.com/2238547/28965641-aec9531a-7944-11e7-8be1-cd97eee8eac7.png)
+![image3](https://user-images.githubusercontent.com/2238547/28967592-6eb0b566-794e-11e7-92c5-7b6b55a92d6d.png)
 
 
-## HOW-to export your spine asset
+# HOW-to export your spine asset
 1. follow the user guide from esoteric software.   
 http://zh.esotericsoftware.com/spine-texture-packer
 2. disable Bleed.   
@@ -84,7 +87,7 @@ http://zh.esotericsoftware.com/spine-texture-packer
 4. export  
 
 
-## About OvOy
+# About OvOy
 [Facebook](https://www.facebook.com/ovoylivewallpaper)  
 [Web](http://ovoy.mobi)  
 [Google Play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp)   
