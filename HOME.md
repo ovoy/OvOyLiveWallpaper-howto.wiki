@@ -2,15 +2,15 @@
 
 ## Setup and Prerequisites
 1. Live2d/Spine anime Editor   
-2. Download OvOy Live Wallpaper from Google play (version 0.853.* or above)  
+2. Download OvOy Live Wallpaper from [Google play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp) (version 0.853.* or above)  
 
 ## Prepare your project folder 
 Project folder should contain below files. Please check [/ovoy_demo_project](https://github.com/ovoy/OvOyLiveWallpaper-howto/tree/master/ovoy_demo_project) . 
 
 ![image1](https://user-images.githubusercontent.com/2238547/28965261-c2af2230-7942-11e7-9a80-b3a2ae2b42d4.png)
 
-1.Spine asset.  
-Export your spine asset with json format including three files:  
+### 1. Spine asset.
+Export your spine asset as json format. Three files should be included in your export:   
 xxx.atlas  
 xxx.json   
 xxx.png    
@@ -19,7 +19,7 @@ NOTE1: Please refer to [how-to-export-your-spine-asset](https://github.com/ovoy/
 NOTE2: Live2d (TBD)  
  
 
-2.[My_Model_name].model.json  
+### 2. [My_Model_name].model.json  
 Configure the properties in model.json  
 ```
 {
@@ -53,9 +53,11 @@ Configure the properties in model.json
 
 ```
 
-3.edit behavior.lua to custom your behavior of Actor
-4.provide the background image file which is defined in #2
-5.provide dialog image
+### 3. edit behavior.lua to custom your behavior of Actor.   
+API: [/doc-api](https://github.com/ovoy/OvOyLiveWallpaper-howto/tree/master/doc-api)  
+Sample: [/behavior](https://github.com/ovoy/OvOyLiveWallpaper-howto/tree/master/ovoy_demo_project/behavior.lua)  
+### 4. provide the background image file which is defined in #2
+### 5. provide dialog image
 
 ## Pack your project file and test
 1. zip your project folder. ex:ovoy_demo_project.zip
@@ -74,6 +76,12 @@ adb push ovoy_demo_project.zip /sdcard/Download
 
 
 ## HOW-to export your spine asset
+1. follow the user guide from esoteric software.   
+http://zh.esotericsoftware.com/spine-texture-packer
+2. disable Bleed.   
+![settings_spine](https://user-images.githubusercontent.com/2238547/27312739-dd6b9cee-559c-11e7-8ac2-9ec194391a89.gif)
+3. enable json  
+4. export  
 
 
 ## About OvOy
