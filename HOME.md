@@ -87,6 +87,8 @@ http://zh.esotericsoftware.com/spine-texture-packer
 4. export  
 
 
+# HOW-to export your Live2d asset (TBD)
+
 # About OvOy
 [Facebook](https://www.facebook.com/ovoylivewallpaper)  
 [Web](http://ovoy.mobi)  
