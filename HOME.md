@@ -107,3 +107,6 @@ http://zh.esotericsoftware.com/spine-texture-packer
 # HOW-to customize interactive behavior for your character(TBD)
 OvOy wallpaper creator could edit the character's behavior in lua script.
 You could find the sample in /ovoy_demo_project_live2d/behavior.lua
+
+# Reference
+[Live2d tutorial](http://www.live2d.com/usermanual/cubism2_cn/beginner-tutorial.html)
