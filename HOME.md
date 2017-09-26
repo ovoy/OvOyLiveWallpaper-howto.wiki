@@ -104,6 +104,6 @@ http://zh.esotericsoftware.com/spine-texture-packer
 (http://sites.cybernoids.jp/cubism2_en/modeler/drawable-object/about)
 6. Place your ext and mtn in separate folder: /exp/,/mtn/
 
-# HOW-to edit interactive behavior for your character(TBD)
+# HOW-to customize interactive behavior for your character(TBD)
 OvOy wallpaper creator could edit the character's behavior in lua script.
 You could find the sample in /ovoy_demo_project_live2d/behavior.lua
