@@ -95,7 +95,7 @@ http://zh.esotericsoftware.com/spine-texture-packer
 4. export  
 
 
-# HOW-to export your Live2d model (TBD)
+# HOW-to export your Live2d model
 1. Support Live2d 2.0
 2. Export two Live2d texture with 1024 size. ex: texture_00 and texture_01
 3. It would be nice to mark boxes/hit area in your Live2d model, ex:  [body],[head],[chect],[leg].
@@ -104,3 +104,6 @@ http://zh.esotericsoftware.com/spine-texture-packer
 (http://sites.cybernoids.jp/cubism2_en/modeler/drawable-object/about)
 6. Place your ext and mtn in separate folder: /exp/,/mtn/
 
+# HOW-to edit interactive behavior for your character(TBD)
+OvOy wallpaper creator could edit the character's behavior in lua script.
+You could find the sample in /ovoy_demo_project_live2d/behavior.lua
