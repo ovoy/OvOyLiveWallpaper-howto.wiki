@@ -1,5 +1,13 @@
 # HOW to make a OvOy Live Wallpaper
 
+# About OvOy Live Wallpaper
+
+OvOy Live Wallpaper brings fun, animated characters to your mobile desktop. Add flair to your plain background and life to your mobile interactivity! Choose your favorite game/anime character and let them make their home on your mobile desktop as an interactive friend today!
+
+[Google Play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp)  
+[Facebook](https://www.facebook.com/ovoylivewallpaper/)   
+iOS (Coming Soon)   
+
 # Setup and Prerequisites
 1. Live2d/Spine anime Editor   
 2. Download OvOy Live Wallpaper from [Google play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp) (version 0.853.* or above)  
@@ -87,10 +95,12 @@ http://zh.esotericsoftware.com/spine-texture-packer
 4. export  
 
 
-# HOW-to export your Live2d asset (TBD)
+# HOW-to export your Live2d model (TBD)
+1. Support Live2d 2.0
+2. Export two Live2d texture with 1024 size. ex: texture_00 and texture_01
+3. It would be nice to mark boxes/hit area in your Live2d model, ex:  [body],[head],[chect],[leg].
+4. Configure your Live2d canvas in 1080w x 1920h first before you design your model.
+5. NOT support "screen" and "multiply" option in Drawing Mode.
+(http://sites.cybernoids.jp/cubism2_en/modeler/drawable-object/about)
+6. Place your ext and mtn in separate folder: /exp/,/mtn/
 
-# About OvOy
-[Facebook](https://www.facebook.com/ovoylivewallpaper)  
-[Web](http://ovoy.mobi)  
-[Google Play](https://play.google.com/store/apps/details?id=mobi.ovoy.iwp)   
-iOS (Coming Soon)  
