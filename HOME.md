@@ -89,10 +89,11 @@ adb push ovoy_demo_project.zip /sdcard/Download
 # HOW-to export your spine asset
 1. follow the user guide from esoteric software.   
 http://zh.esotericsoftware.com/spine-texture-packer
-2. disable Bleed.   
+2. use spine tool version 3.5 or above.  
+3. disable Bleed.   
 ![settings_spine](https://user-images.githubusercontent.com/2238547/27312739-dd6b9cee-559c-11e7-8ac2-9ec194391a89.gif)
-3. enable json  
-4. export  
+4. enable json  
+5. export  
 
 
 # HOW-to export your Live2d model
